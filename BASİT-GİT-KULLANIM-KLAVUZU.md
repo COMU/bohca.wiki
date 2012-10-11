@@ -30,7 +30,7 @@ Git de bir sürüm kontrol sistemine bir alternatiftir. En büyük farkı ise da
 * Git dağıtık (distributed) olduğu için her bir geliştiricinin makinesinde proje bütün geçmişi ile birlikte tutulabiliyor. İlk başta bunun işlemleri yavaşlattığı ve disk israfı olduğu düşünülebilir. Fakat git'in oldukça etkin algoritmalar kullanması sayesinde bu sorunlar hiç yaşanmıyor.
 
 *** 
-Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır.
+****__Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır.
 ***
 
 
