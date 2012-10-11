@@ -29,13 +29,15 @@ Git de bir sürüm kontrol sistemine bir alternatiftir. En büyük farkı ise da
 * Git offline olarak kullanılabiliyor.
 * Git dağıtık (distributed) olduğu için her bir geliştiricinin makinesinde proje bütün geçmişi ile birlikte tutulabiliyor. İlk başta bunun işlemleri yavaşlattığı ve disk israfı olduğu düşünülebilir. Fakat git'in oldukça etkin algoritmalar kullanması sayesinde bu sorunlar hiç yaşanmıyor.
 
-`**_Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır._**` 
+***
+
+**_Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır._** 
+
 
 ***
 
 # GİT KURULUMU
 
-***
 
 Git komut satırı aracını yüklemek için konsolda aşağıdaki komutu kullanırız: 
 
@@ -54,7 +56,56 @@ Git ile çalışmaya başlamadan önce git'e ad ve epostamızı vermemiz gerekir
 `**_git config  - -global user.email “email adresi”_**`  
 
 
+# GİT KULLANIMI
+Proje isminde bir dizinde projemizin kodları bulunsun. Projeyi git sürüm kontrolüne vermek için şöyle yapmalıyız:
+`cd proje`
+ 
 
+              
+`git init`
+
+
+
+Bu adımdan sonra git'ten bir cevap gelir.
+
+`İnitialized empty Git repository in .git/`
+
+Böylece yeni bir çalışma dizini başlatmış olduk. Klasörümüz bir git deposu haline geldi. Yani  `-- .git` adında yeni bir dizin oluşturuldu.
+
+
+
+Şimdi git'e geçerli dizindeki tüm dosyaların görüntüsünü almasını söylemeliyiz.
+             
+`git add . ` 
+
+
+Bu görüntü git'in `index` denilen geçici bir alanında saklanır. İndexin içeriğini kalıcı olarak saklamak için; 
+
+`git commit `
+
+
+komutunu kullanırız. Bu komutu girdiğinizde karşınıza yaptığınız versiyonu açıklamak için bir tanım girmeniz istenecek. Böylece projenin ilk versiyonu kaydedilmiş olur.
+ 
+`git commit -m 'mesaj' `
+
+
+şeklinde komut verirsek commit mesajımızı komut ile birlikte yazmış oluruz.
+  
+
+Bundan sonra projenin yeni sürümlerini eklemek veya değişiklikler yapmak için yine değişiklikleri önce index'e ekleriz.
+
+
+
+`git add dosya1 dosya2 dosya3`
+
+Nelerin teslim edilmek üzere olduğunu görmek için;
+`git diff  -- cached`
+
+
+
+komutunu kullanırız.
+ 
+Sadece    `git diff`    komutu ise index'e eklenmemiş değişikliklerimizi görmemizi sağlar.
 
 
 
