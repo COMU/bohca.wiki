@@ -1,4 +1,4 @@
-# ****İÇİNDEKİLER****# 
+# ****İÇİNDEKİLER**** 
 * Sürüm Kontrol Sistemleri
 * Git Nedir?
 * Git Kurulumu
@@ -6,7 +6,7 @@
 * Proje Geçmişini Görüntülemek
 * Dalları Yönetmek
 
-# ****SÜRÜM KONTROL SİSTEMLERİ****# 
+# ****SÜRÜM KONTROL SİSTEMLERİ****
 
 Proje geliştirirken, proje geliştirim sürecine bağlı olarak kodlarımızı bir klasörde yedekleriz. Ancak yedekler çoğaldıkça hem yedekler karışmaya hem de alandan israf etmeye başlarız. Bu problemleri çözmeye yarayan yardımcı programlar vardır. Bunlar bizim çalışmalarımızın yedeğini bizim yerimize alarak hem yerden, zamandan hem de kargaşadan tasarruf etmemizi sağlar. Görevleri sadece yedek almak değildir. Yaptığı en basit görevi budur. Bu araçlara sürüm kontrol sistemleri ya da versiyon kontrol sistemleri denir. 
 
