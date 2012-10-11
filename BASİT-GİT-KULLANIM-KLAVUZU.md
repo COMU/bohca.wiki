@@ -1,8 +1,6 @@
 #İÇİNDEKİLER
 
 * Sürüm Kontrol Sistemleri
-***
-
 * Git Nedir?
 * Git Kurulumu
 * Git Kullanımı
