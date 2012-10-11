@@ -37,7 +37,7 @@ Git komut satırı aracını yüklemek için konsolda aşağıdaki komutu kullan
 
 ***
          
-**__sudo apt-get install git-core__**
+***__sudo apt-get install git-core__***
 
 
 ***
@@ -49,7 +49,7 @@ Git ile çalışmaya başlamadan önce git'e ad ve epostamızı vermemiz gerekir
 
 ***
  
-**__git config  - -global user.name “isim,soyisim”__**
+** __ git config  - -global user.name “isim,soyisim” __ **
 
 
 ***
