@@ -49,7 +49,7 @@ Git ile çalışmaya başlamadan önce git'e ad ve epostamızı vermemiz gerekir
 
 ***
  
-**_git config  - -global user.name “isim,soyisim”_**
+`**_git config  - -global user.name “isim,soyisim”_**`
 **_git config  - -global user.email “email adresi”_**   
 
 ***
