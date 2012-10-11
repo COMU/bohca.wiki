@@ -30,14 +30,14 @@ Git de bir sürüm kontrol sistemine bir alternatiftir. En büyük farkı ise da
 * Git dağıtık (distributed) olduğu için her bir geliştiricinin makinesinde proje bütün geçmişi ile birlikte tutulabiliyor. İlk başta bunun işlemleri yavaşlattığı ve disk israfı olduğu düşünülebilir. Fakat git'in oldukça etkin algoritmalar kullanması sayesinde bu sorunlar hiç yaşanmıyor.
 
 *** 
-***__Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır.__***
+**_Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır._**
 ***
 # GİT KURULUMU
 Git komut satırı aracını yüklemek için konsolda aşağıdaki komutu kullanırız: 
 
 ***
          
-***__sudo apt-get install git-core__***
+**_sudo apt-get install git-core_**
 
 
 ***
@@ -49,10 +49,11 @@ Git ile çalışmaya başlamadan önce git'e ad ve epostamızı vermemiz gerekir
 
 ***
  
-**__git config  - -global user.name “isim,soyisim”__**
-
+**_git config  - -global user.name “isim,soyisim”_**
+**_git config  - -global user.email “email adresi”_**   
 
 ***
+
 
 
 
