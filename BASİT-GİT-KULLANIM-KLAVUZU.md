@@ -20,3 +20,19 @@ Sürüm kontrol sistemleri projeniz ya da herhangi bir klasör üzerinde yapıla
 * Diğer çalışanların değişikliklerden haberdar olmasını sağlar.
 * Kopyalar arasında rahatça geçiş yapıp farklı denemeler ve testler yapmamıza olanak sağlar.
 
+# GİT NEDİR?
+Git de bir sürüm kontrol sistemine bir alternatiftir. En büyük farkı ise dağıtık bir yapı kullanıyor olmasıdır. Diğer sistemler merkezi bir yapı kullanırken ve bu yapıya sürekli bağlı olmak gerekirken git’te her kullanıcıda bütün bir kopya mevcuttur ve internet olmayan ortamlarda dahi proje geliştirilmeye devam edilebiliyor.
+
+* Git gerçekten çok hızlı
+* Git kaynak depoları disk üzerinde çok az yer kaplıyor.
+* Git ile dallanma (branching) ve birleştirme(merging) işlemleri kolay ve hızlı
+* Git offline olarak kullanılabiliyor.
+* Git dağıtık (distributed) olduğu için her bir geliştiricinin makinesinde proje bütün geçmişi ile birlikte tutulabiliyor. İlk başta bunun işlemleri yavaşlattığı ve disk israfı olduğu düşünülebilir. Fakat git'in oldukça etkin algoritmalar kullanması sayesinde bu sorunlar hiç yaşanmıyor.
+
+*** Git Linux Kernel, android gibi büyük projelerde şu anda kullanılmaktadır.
+***
+
+
+
+
+
