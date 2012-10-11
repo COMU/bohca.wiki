@@ -41,7 +41,7 @@ Git de bir sürüm kontrol sistemine bir alternatiftir. En büyük farkı ise da
 
 Git komut satırı aracını yüklemek için konsolda aşağıdaki komutu kullanırız: 
 
-`**_sudo apt-get install git-core_**`
+`sudo apt-get install git-core`
          
 
 
@@ -52,8 +52,8 @@ Git ile çalışmaya başlamadan önce git'e ad ve epostamızı vermemiz gerekir
 
 
 
-`**_git config  - -global user.name “isim,soyisim”_**`
-`**_git config  - -global user.email “email adresi”_**`  
+`git config  - -global user.name “isim,soyisim”`
+`git config  - -global user.email “email adresi”`  
 
 
 # GİT KULLANIMI
@@ -106,6 +106,150 @@ Nelerin teslim edilmek üzere olduğunu görmek için;
 komutunu kullanırız.
  
 Sadece    `git diff`    komutu ise index'e eklenmemiş değişikliklerimizi görmemizi sağlar.
+
+
+
+Durumumuzun kısa özeti için ise;
+`git status`
+deriz.
+Her dosya için `git add` kullanmak yerine 
+            
+ `git commit -a`
+
+
+diyerek otomatik olarak içeriği değişen dosyaları fark edip index'e eklemesini sağlayabiliriz.
+
+# PROJE GEÇMİŞİNİ GÖRÜNTÜLEMEK
+
+Herhangi bir noktada, yaptığımız değişikliklerin geçmişini görmek için;
+              
+` git log`
+
+
+
+Her adımda yaptığımız değişikliklerin tamamı için;
+`git log -p`
+
+
+
+Değişikliklerin özeti için ise;
+
+
+`git log  - -stat - -summary `
+
+komutları kullanılır.
+
+
+# DALLARI YÖNETMEK
+
+Bir git deposu geliştirmenin birçok dalını idare edebilir.
+          
+`git branch deneme`
+
+          
+komutu “deneme” adında bir dal oluşturmamızı sağlar.
+
+` git branch` 
+
+
+ile var olan tüm dalların listesini görürüz.
+
+***
+
+        ** Deneme** 
+        ** *master **
+
+***
+
+şeklinde gördüğümüz dalların listesinde “ * ” işareti çalışmakta olduğumuz dalı gösterir. Master varsayılan daldır. Deneme ise bizim oluşturduğumuz daldır.
+
+git checkout deneme 
+
+komutu ile deneme dalına geçebiliriz.
+
+
+Bir daldayken değişiklik yapar ve master dalına geçersek o değişiklik o dalda kalır. Oluşturduğumuz tüm dallar birbirinden ayrılır. Masterda tüm değişiklikleri birleştirmek için; 
+
+
+
+           `git merge deneme`           
+Eğer değişiklikler çakışırsa şüpheli dosyalar solunda bir işaret ile gösterilir. “git diff” komutu ile bu yapılır. Sorun çözülünce 
+ 
+`git commit -a `
+
+
+komutu birleştirmenin sonucunu teslim eder.
+ Ve “ gitk ” komutu geçmişteki değişikliklerin görsel halini verir.
+Bir dalı silmek için;
+
+
+               `git branch -D dal_adı` 
+
+`git clone  /home/kullanici_adi/klasor_adi   dizin_adı`
+
+
+komutu belirtilen yoldaki projeyi tüm geçmişi ile birlikte tamamen bu yeni dizine kopyalar.
+
+
+
+`git pull  /home/kullanici_adi/klasor_adi  master`
+
+
+komutu ise master dalındaki değişiklikleri geçerli dal ile birleştirir.
+
+Eğer yapılan değişikliklerde çakışmalar olursa bunlar elle düzeltilmek zorundadır.
+`git fecth  /home/kullanci_adi/klasor_adi master`
+
+
+
+Komutu bir önceki komuttan farklı olarak dalları birleştirmeden değişiklikleri gösteriyor.
+`'gitk'` dahili git GUI(Grafiksel Kullanıcı Arayüzü) için kullanılır. Bir kullanıcı için geçmişten bu yana yapılan değişiklikleri görselleştirmek istersek o zaman ise şu komutu kullanmalıyız:
+`
+gitk HEAD..FETCH_HEAD`
+
+
+Bu komut git log ile gördüğümüz iki noktalı aralık gösterimini kullanıyor.
+Ancak biz dersek ki her iki kullanıcı tarafında olan değişiklikleri gösterme, taraflardan herhangi birinde olmayan değişikleri göster dersek o zaman komutta ufak bir değişiklik yapmalıyız.
+
+
+
+
+`gitk HEAD…FETCH_HEAD`
+Bir önceki komuttan tek farkı sadece üç noktalı olmasıdır. 
+	Bir proje üzerinde grup halinde çalışırken genellikle bir depo ile tekrar tekrar çalışırız. İşimizi daha da kolaylaştırmak için uzak bir depo tanımlayabiliriz. Bunu da şu komutla gerçekleştiriyoruz:
+
+`git remote add  depo_adi  uzak_sunucu_yolu`
+
+
+	Bu komut ile çekilen ne varsa bir uzak takip dalında tutulur. Bu durumdaysa dalın adı …/master olur.
+ `git log  –p master..octo/master `
+
+
+	Eğer bir kullanıcı diğer kullanıcının “master” dalından ayrıldığı andan itibaren yaptığı değişikleri listelemek istersek:
+
+`git pull  .remotes/…/master`
+
+**#(kullanıcının ismi burada ‘octo’)**
+	Daha sonra yapılan değişiklikleri kendi master dalımızda birleştirmek istersek daha önce bahsettiğimiz ‘merge’ komutunu kullanmalıyız. Ancak birleştirme daha farklı bir yolla da yapılabilir. Aşağıdaki komut bunu sağlar.
+
+
+ ‘pull’ komut satırında ne verilirse verilsin her zaman geçerli dal ile birleştirir. Dolayısıyla ‘merge’ ile yaptığımız birleştirme işlemi ‘pull’ ile de yapabiliyoruz.
+
+
+`git grep “merhaba” v2.5`
+
+komutu herhangi bir metni, herhangi bir sürüm içinde aramak için kullanabiliriz.
+Bu komut v2.5 içinde “merhaba” geçen tüm dosyaları arayacaktır. Eğer teslim adını vermezsek git-grep dizindeki bütün dosyalarda arama yapacaktır.
+	
+
+`git show v2.5:Makefile`
+
+Komutu dosyaları görüntülemek için kullanılıyor.
+
+
+
+
+
 
 
 
