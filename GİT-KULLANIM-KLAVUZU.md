@@ -143,6 +143,13 @@ Git'te default olarak master dalı gelir.İstersek başka dallar oluşturabiliri
 > * git branch yeni_dal_ismi (yeni dal oluşturmamızı sağlar.)
 * git checkout yeni_dal_ismi (o dala geçmemizi sağlar.)
 * git branch -D branch_adı     (dalı siler.)
+
+Birden fazla dalımız varken iki daldaki değişiklikleri birleştirmek için merge komutunu kullanıyoruz.
+> * git merge dal_adı
+
+Bu komut ile bulunduğumuz branch, burada ismini verdiğimiz branch ile birleşmiş oluyor.
+Merge işlemi iki farklı geliştirici ortak değşiklikleri commitlemiş ise çakışmalara yol açabilir.Buna dikkat etmek gerekir.
+
 ### DOSYA SİLME
 Commitlediğimiz bir dosyayı silmek için :
 
