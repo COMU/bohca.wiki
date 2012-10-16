@@ -17,7 +17,9 @@ Bu kısmı isterseniz yapmazsınız.Ama buradaki isim ve mail bilgilerini vermed
 ***
 * `git config - -global user.name “isim,soyisim”` 
 * `git config - -global user.email “email adresi”`
+
 ***
+
 > 
 Bu ayarlar kurulumdan sonra da yapılabiliyor.
 > 
