@@ -107,3 +107,33 @@ Bu adres github'ta proje sayfamızda bulunmakta.
 bknz.[https://github.com/COMU/bohca](https://github.com/COMU/bohca)
 
 Proje tüm değişiklikleri ile artık bilgisayarımızda.
+
+## GİT KULLANIMI
+Projemize ilk commit'i yapalım:
+> Öncelikle depoya eklemek istediğimiz veya daha önce eklenmiş,değişiklik yapılmış dosyayı index denilen git geçici alanına eklemeliyiz.
+
+***
+`git add dosya_ismi`
+
+***
+> Şimdi bu dosyanın geçici alandan alınıp yerel depoya gönderilebilmesi için commit edilmesi gerekli.
+
+***
+`git commit -m"commitin içeriğini anlatan mesajımız"`
+
+***
+> Böylece dosyamız yerel depoya atıldı.Ancak henüz uzak depoya ulaşmadı.Uzak depoya atabilmemiz için ise:
+
+***
+`git push origin bulunduğumuz_branch_dalı`
+
+***
+> * Bu komut ile beraber yaptığımız değişiklikler uzak depoya gönderilmiş oldu.
+  * Bu şekilde proje arkadaşlarımızın yaptığı değişiklikleri kendi yerl depomuza çekmek için ise:
+
+***
+`git pull`
+
+***
+
+
