@@ -20,7 +20,7 @@
 Git kurulum paketi depoda mevcut.Oradan paketi kuruyoruz.
 
 bknz.  [indirme](http://git-scm.com/downloads)
-![resim](file:///home/mss/Desktop/snapshot2.png)
+[resim](file:///home/mss/Desktop/snapshot2.png)
 ***
 
 * `sudo apt-get install git-core`
