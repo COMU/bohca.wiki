@@ -21,5 +21,10 @@ Bu kısmı isterseniz yapmazsınız.Ama buradaki isim ve mail bilgilerini vermed
 ***
 
 > 
-Bu ayarlar kurulumdan sonra da yapılabiliyor.
+*Bu ayarlar kurulumdan sonra da yapılabiliyor.
 > 
+ Bilgisayarımız ve Github arasında güvenli bir bağlantı sağlayabilmek için ssh-key kullanmalıyız.
+Bunun için bilgisayarımızda ssh-key oluşturmamız gerek.Önce var olan bir key var mı diye bakalım.
+
+
+
