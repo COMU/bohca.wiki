@@ -12,7 +12,7 @@ bknz.  [indirme](http://git-scm.com/downloads)
 Paketi kurduktan sonra git yapılandırmasına geçiyoruz. 
 > 
 Bu kısmı isterseniz yapmazsınız.Ama buradaki isim ve mail bilgilerini vermediğiniz zaman proje üzerinde commit yaptığınızda, commit mesajlarınızda github kullanıcı adınız değil de commiti yaptığınız bilgisayarın kullanıcı adı görünüyor.
-> 
+
 ***
 * `git config - -global user.name “isim,soyisim”` 
 * `git config - -global user.email “email adresi”`
@@ -21,7 +21,7 @@ Bu kısmı isterseniz yapmazsınız.Ama buradaki isim ve mail bilgilerini vermed
 
 > 
 *Bu ayarlar kurulumdan sonra da yapılabiliyor.
-> 
+ 
  Bilgisayarımız ve Github arasında güvenli bir bağlantı sağlayabilmek için ssh-key kullanmalıyız.
 Bunun için bilgisayarımızda ssh-key oluşturmamız gerek.Önce var olan bir key var mı diye bakalım.
 
@@ -34,7 +34,7 @@ Bunun için bilgisayarımızda ssh-key oluşturmamız gerek.Önce var olan bir k
 ***
 >
  Daha önce oluşturulmuş bir key'imiz varsa onu silip yeni oluşturabiliriz.
-> 
+ 
 
 ***
 
@@ -60,7 +60,7 @@ Yeni bir ssh key oluşturmak için :
 * Generating public/private rsa key pair.
 * Enter file in which to save the key (/home/you/.ssh/id_rsa):
  
-> 
+ 
 
 ***
 
@@ -72,7 +72,7 @@ Karşımıza yukarıdaki kısım geliyor ve onu enter ile geçiyoruz...
 * Enter passphrase (empty for no passphrase): [Type a passphrase]
 * Enter same passphrase again: [Type passphrase again]
 
-> 
+ 
 
 ***
 
@@ -88,7 +88,7 @@ Burada ise bizden, ssh-key oluşturmak için(belli bir algoritma ile oluşturulu
 ***
 > 
 Buna benzer bir ekran çıktısı aldıysak işlemi doğru tamamlamışız demektir.
-> 
+ 
 
 * Şimdi ~/.ssh/id_rsa.pub ' da oluşmuş olan ssh-key 'imizi github'a eklememiz gerekli.
 * Github'ta Account settings'te sol taraftaki add ssh key bölümüne girip oraya ssh keyimizi ekliyoruz.
