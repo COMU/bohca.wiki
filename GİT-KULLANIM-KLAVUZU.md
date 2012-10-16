@@ -1,4 +1,4 @@
-# GİT KURULUMU
+## GİT KURULUMU
 
 Git kurulum paketi depoda mevcut.Oradan paketi kuruyoruz.
 
