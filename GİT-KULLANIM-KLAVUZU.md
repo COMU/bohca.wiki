@@ -47,4 +47,55 @@ Bunun için bilgisayarımızda ssh-key oluşturmamız gerek.Önce var olan bir k
 
 ***
 
+Yeni bir ssh key oluşturmak için :
 
+
+***
+
+* `ssh-keygen`
+
+***
+>
+# Creates a new ssh key using the provided email
+# Generating public/private rsa key pair.
+# Enter file in which to save the key (/home/you/.ssh/id_rsa):
+ 
+> 
+Karşımıza yukarıdaki kısım geliyor ve onu enter ile geçiyoruz...
+
+> 
+#Enter passphrase (empty for no passphrase): [Type a passphrase]
+# Enter same passphrase again: [Type passphrase again]
+
+> 
+Burada ise bizden, ssh-key oluşturmak için(belli bir algoritma ile oluşturulur) anahtar bir kelime yazmamız isteniyor.
+
+***
+
+Your identification has been saved in /home/you/.ssh/id_rsa.
+# Your public key has been saved in /home/you/.ssh/id_rsa.pub.
+# The key fingerprint is:
+# 01:0f:f4:3b:ca:85:d6:17:a1:7d:f0:68:9d:f0:a2:db your_email@youremail.com
+
+***
+> 
+Buna benzer bir ekran çıktısı aldıysak işlemi doğru tamamlamşız demektir.
+> 
+Şimdi ~/.ssh/id_rsa.pub ' da oluşmuş olan ssh-key 'imizi github'a eklememiz gerekli.
+
+***
+ Github'ta Account settings'te sol taraftaki add ssh key bölümüne girip oraya ssh keyimizi ekliyoruz.
+
+***
+Sıra geldi github'taki projemizi bilgisayarımıza çekmeye.
+Git üç ağaç kolu şeklinde çalışıyor diyebiliriz.İlk kısım çalıştığımız dizin,ikinci kısım yereldeki depomuz,diğer kısım ise uzak depodur.Şimdi **### clone** komutu ile uzaktaki projeyi çekeceğiz.
+
+***
+
+`git clone uzak_sunucu_adresi`
+
+***
+> 
+Bu adres github'ta proje sayfamızda bulunmakta.
+bknz.[https://github.com/COMU/bohca](https://github.com/COMU/bohca)
+> 
