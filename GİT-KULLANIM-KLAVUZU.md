@@ -105,5 +105,5 @@ Git üç ağaç kolu şeklinde çalışıyor diyebiliriz.İlk kısım çalışt�
 > 
 Bu adres github'ta proje sayfamızda bulunmakta.
 bknz.[https://github.com/COMU/bohca](https://github.com/COMU/bohca)
-> 
+
 Proje tüm değişiklikleri ile artık bilgisayarımızda.
