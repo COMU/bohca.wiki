@@ -61,13 +61,21 @@ Generating public/private rsa key pair.
 Enter file in which to save the key (/home/you/.ssh/id_rsa):
  
 > 
+
+***
+
 Karşımıza yukarıdaki kısım geliyor ve onu enter ile geçiyoruz...
+
+***
 
 > 
 Enter passphrase (empty for no passphrase): [Type a passphrase]
 Enter same passphrase again: [Type passphrase again]
 
 > 
+
+***
+
 Burada ise bizden, ssh-key oluşturmak için(belli bir algoritma ile oluşturulur) anahtar bir kelime yazmamız isteniyor.
 
 ***
@@ -81,7 +89,8 @@ The key fingerprint is:
 > 
 Buna benzer bir ekran çıktısı aldıysak işlemi doğru tamamlamşız demektir.
 > 
-Şimdi ~/.ssh/id_rsa.pub ' da oluşmuş olan ssh-key 'imizi github'a eklememiz gerekli.
+
+* Şimdi ~/.ssh/id_rsa.pub ' da oluşmuş olan ssh-key 'imizi github'a eklememiz gerekli.
 
 ***
  Github'ta Account settings'te sol taraftaki add ssh key bölümüne girip oraya ssh keyimizi ekliyoruz.
