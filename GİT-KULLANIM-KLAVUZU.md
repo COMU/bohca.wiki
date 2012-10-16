@@ -109,6 +109,8 @@ bknz.[https://github.com/COMU/bohca](https://github.com/COMU/bohca)
 Proje tüm değişiklikleri ile artık bilgisayarımızda.
 
 ## GİT KULLANIMI
+
+### DEPOYA DOSYA EKLEME 
 Projemize ilk commit'i yapalım:
 > Öncelikle depoya eklemek istediğimiz veya daha önce eklenmiş,değişiklik yapılmış dosyayı index denilen git geçici alanına eklemeliyiz.
 
