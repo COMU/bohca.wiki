@@ -56,16 +56,16 @@ Yeni bir ssh key oluşturmak için :
 
 ***
 >
-# Creates a new ssh key using the provided email
-# Generating public/private rsa key pair.
-# Enter file in which to save the key (/home/you/.ssh/id_rsa):
+Creates a new ssh key using the provided email
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/you/.ssh/id_rsa):
  
 > 
 Karşımıza yukarıdaki kısım geliyor ve onu enter ile geçiyoruz...
 
 > 
-#Enter passphrase (empty for no passphrase): [Type a passphrase]
-# Enter same passphrase again: [Type passphrase again]
+Enter passphrase (empty for no passphrase): [Type a passphrase]
+Enter same passphrase again: [Type passphrase again]
 
 > 
 Burada ise bizden, ssh-key oluşturmak için(belli bir algoritma ile oluşturulur) anahtar bir kelime yazmamız isteniyor.
@@ -73,9 +73,9 @@ Burada ise bizden, ssh-key oluşturmak için(belli bir algoritma ile oluşturulu
 ***
 
 Your identification has been saved in /home/you/.ssh/id_rsa.
-# Your public key has been saved in /home/you/.ssh/id_rsa.pub.
-# The key fingerprint is:
-# 01:0f:f4:3b:ca:85:d6:17:a1:7d:f0:68:9d:f0:a2:db your_email@youremail.com
+Your public key has been saved in /home/you/.ssh/id_rsa.pub.
+The key fingerprint is:
+01:0f:f4:3b:ca:85:d6:17:a1:7d:f0:68:9d:f0:a2:db your_email@youremail.com
 
 ***
 > 
