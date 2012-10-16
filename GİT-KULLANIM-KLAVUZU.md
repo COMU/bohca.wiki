@@ -142,4 +142,19 @@ Git'te default olarak master dalı gelir.İstersek başka dallar oluşturabiliri
 
 > * git branch yeni_dal_ismi (yeni dal oluşturmamızı sağlar.)
 * git checkout yeni_dal_ismi (o dala geçmemizi sağlar.)
+* git branch -D branch_adı     (dalı siler.)
+### DOSYA SİLME
+Commitlediğimiz bir dosyayı silmek için :
 
+***
+`git rm dosya_adı`
+`git push origin bulunduğumuz_dal_ismi` (bu adım yapılan her değişikliğin uzak depoya gönderilebilmesi için yapılmalıdır.)
+***
+
+
+Ancak bu komut ile dosya silinir.Dosyayı geri döndürmek mümkündür.Ve dosya silindikten sonra commit mesajları tutulmaya devam eder.Dosyayı geri döndürme ise dosyanın loglarının tutuluyor olması ile mümkündür.
+
+***
+`git revert silinen_dosya_log_id`
+
+***
