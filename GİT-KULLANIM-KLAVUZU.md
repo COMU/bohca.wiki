@@ -135,5 +135,9 @@ Projemize ilk commit'i yapalım:
 `git pull`
 
 ***
+### DALLAR (BRANCHES)
+Git'te default olarak master dalı gelir.İstersek başka dallar oluşturabiliriz ve silebiliriz.
 
+> * git branch yeni_dal_ismi (yeni dal oluşturmamızı sağlar.)
+* git checkout yeni_dal_ismi (o dala geçmemizi sağlar.)
 
