@@ -1,4 +1,4 @@
-![resim](http://imageshack.us/scaled/landing/13/stagea001j.jpg)## GİT NEDİR?
+## Git Nedir?
 
 * Proje geliştirirken, kodlarımızı bir klasörde yedekliyoruz. Ancak yedekler çoğaldıkça hem yedekler karışmaya başlıyor hem de alanımız azalıyor. Bu problemleri çözmeye yarayan yardımcı programlar var. Bunlar bizim çalışmalarımızın yedeğini bizim yerimize alarak hem yerden, zamandan hem de kargaşadan tasarruf etmemizi sağlıyor. Bu araçlara sürüm kontrol sistemleri ya da versiyon kontrol sistemleri deniyor.
 
@@ -16,7 +16,7 @@
     4.Git offline olarak kullanılabiliyor.
     5.Git dağıtık (distributed) olduğu için her bir geliştiricinin makinesinde proje bütün geçmişi ile birlikte tutulabiliyor. İlk başta bunun işlemleri yavaşlattığı ve disk israfı olduğu düşünülebilir. Fakat git'in oldukça etkin algoritmalar kullanması sayesinde bu sorunlar hiç yaşanmıyor.
 
-## GİT KURULUMU
+## Git Kurulumu
 
 Git kurulum paketi depoda mevcut.Oradan paketi kuruyoruz.
 
@@ -125,9 +125,9 @@ bknz.[https://github.com/COMU/bohca](https://github.com/COMU/bohca)
 
 Proje tüm değişiklikleri ile artık bilgisayarımızda.
 
-## GİT KULLANIMI
+## Git Kullanımı
 
-### DEPOYA DOSYA EKLEME 
+### Depoya Dosya Ekleme 
 Projemize ilk commit'i yapalım:
 > Öncelikle depoya eklemek istediğimiz veya daha önce eklenmiş,değişiklik yapılmış dosyayı index denilen git geçici alanına eklemeliyiz.
 
@@ -154,7 +154,7 @@ Projemize ilk commit'i yapalım:
 `git pull`
 
 ***
-### DALLAR (BRANCHES)
+### Dallar (Branches)
 Git'te default olarak master dalı gelir.İstersek başka dallar oluşturabiliriz ve silebiliriz.
 
 > * git branch yeni_dal_ismi (yeni dal oluşturmamızı sağlar.)
@@ -167,7 +167,7 @@ Birden fazla dalımız varken iki daldaki değişiklikleri birleştirmek için m
 Bu komut ile bulunduğumuz branch, burada ismini verdiğimiz branch ile birleşmiş oluyor.
 Merge işlemi iki farklı geliştirici ortak değşiklikleri commitlemiş ise çakışmalara yol açabilir.Buna dikkat etmek gerekir.
 
-### DOSYA SİLME
+### Dosya Silme
 Commitlediğimiz bir dosyayı silmek için :
 
 ***
