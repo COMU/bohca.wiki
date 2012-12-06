@@ -183,7 +183,7 @@ Ancak bu komut ile dosya silinir.Dosyayı geri döndürmek mümkündür.Ve dosya
 
 ***
 
-# Son Kayıt İşlemini Değiştirmek
+##  Son Kayıt İşlemini Değiştirmek
 
   Eğer kaydı çok erken yapmışsanız, bazı dosyaları eklemeyi unutmuşsanız ya da kayıt mesajında
 hata yapmışsanız, sık rastlanan düzeltme işlemlerinden birini kullanabilirsiniz. Kaydı değiştirmek
@@ -194,7 +194,7 @@ isterseniz, commit komutunu --amend seçeneğiyle çalıştırabilirsiniz:
 Bu komut, hazırlık alanındaki değişiklikleri alıp bunları kaydı değiştirmek için kullanır. Eğer
 son kaydınızdan beri hiçbir değişiklik yapmamışsanız o zaman kaydınızın bellek kopyası aynı kalacak ve değiştireceğiniz tek şey kayıt mesajı olacaktır.
 
-# Kayda Hazırlanmış Bir Dosyayı Hazırlık Alanından Kaldırmak
+## Kayda Hazırlanmış Bir Dosyayı Hazırlık Alanından Kaldırmak
 
 benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldıralım:
 
@@ -214,7 +214,7 @@ benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldır
 
 "benchmarks.rb" dosyası hazırlık alanından kaldırıldı ama hâlâ değişmiş olarak görünüyor.
 
-# Değişmiş Durumdaki Bir Dosyayı Değişmemiş Duruma Geri Getirmek
+## Değişmiş Durumdaki Bir Dosyayı Değişmemiş Duruma Geri Getirmek
 
 ***
 >     $ git checkout -- benchmarks.rb
@@ -238,7 +238,7 @@ o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
 
 "passwords.txt" adlı dosyayı tüm geçmişten kaldırmak için filter-branch seçeneği olan "--tree-filter" kullanılabilir.
 
-# Git'de Eski Sürüme Geri Dönme
+## Git'de Eski Sürüme Geri Dönme
 ***
 >    $git log
     commit a867b4af366350be2e7c21b8de9cc6504678a61b`
