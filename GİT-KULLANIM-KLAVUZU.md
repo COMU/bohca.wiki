@@ -198,37 +198,37 @@ son kaydınızdan beri hiçbir değişiklik yapmamışsanız o zaman kaydınız�
 
 benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldıralım:
 
- `$ git reset HEAD benchmarks.rb`
- `benchmarks.rb: locally modified`
- `$ git status`
- `# On branch master`
- `# Changes to be committed:`
- `# (use "git reset HEAD <file>..." to unstage)`
- `# modified: README.txt`
- `# Changed but not updated:`
- `# (use "git add <file>..." to update what will be committed)`
- `# (use "git checkout -- <file>..." to discard changes in working directory)`
- `# modified: benchmarks.rb`
+ > `$ git reset HEAD benchmarks.rb`
+ > `benchmarks.rb: locally modified`
+ > `$ git status`
+ > `# On branch master`
+ > `# Changes to be committed:`
+ > `# (use "git reset HEAD <file>..." to unstage)`
+ > `# modified: README.txt`
+ > `# Changed but not updated:`
+ > `# (use "git add <file>..." to update what will be committed)`
+ > `# (use "git checkout -- <file>..." to discard changes in working directory)`
+ > `# modified: benchmarks.rb`
  
 
 "benchmarks.rb" dosyası hazırlık alanından kaldırıldı ama hâlâ değişmiş olarak görünüyor.
 
 # Değişmiş Durumdaki Bir Dosyayı Değişmemiş Duruma Geri Getirmek
 
-`$ git checkout -- benchmarks.rb`
- `$ git status`
- `# On branch master`
- `# Changes to be committed:`
- `# (use "git reset HEAD <file>..." to unstage)`
- `# modified: README.txt`
+> `$ git checkout -- benchmarks.rb`
+> `$ git status`
+> `# On branch master`
+> `# Changes to be committed:`
+> `# (use "git reset HEAD <file>..." to unstage)`
+> `# modified: README.txt`
 
 Gördüğünüz gibi değişiklikler çöpe atıldı. Bunun tehlikeli bir komut olduğunu aklınızdan çıkarmayın:
 o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
 
 # Tüm Kayıttan Bir Dosyayı Kaldırma
 
-`$ git filter-branch --tree-filter 'rm -f passwords.txt' HEAD`
-`Rewrite 6b9b3cf04e7c5686a9cb838c3f36a8cb6a0fc2bd (21/21)`
-`Ref 'refs/heads/master' was rewritten`
+> `$ git filter-branch --tree-filter 'rm -f passwords.txt' HEAD`
+> `Rewrite 6b9b3cf04e7c5686a9cb838c3f36a8cb6a0fc2bd (21/21)`
+> `Ref 'refs/heads/master' was rewritten`
 
 "passwords.txt" adlı dosyayı tüm geçmişten kaldırmak için filter-branch seçeneği olan "--tree-filter" kullanılabilir.
