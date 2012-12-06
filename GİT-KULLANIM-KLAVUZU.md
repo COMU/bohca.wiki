@@ -279,3 +279,14 @@ eğer henüz commit yayınlamadıysak, sıfırlamak basitçe:
     #Bu değişiklikleri kaydeder, o halde sıfırlandıktan sonraki parçayı yeniden uygular
     #Eğer bir şeyler değiştiyse çakışmaları birleştirebilirsin.
 
+Öte yandan, eğer çalışması yayımlandıysa, dalın sıfırlanmasını istemezsin. Bu durumda gerçekte de commit'i eski haline döndürebilirsin. Git ile, geri dönme işleminin (revert)çok özel bir anlamı vardır: bu durumu dengelemek için ters bir düzeltmeyle yeni bir commit oluşturun. Bu şekilde yeniden bir tarih yazmamış oluruz.
+
+    #3 tane geri dönüş commitini oluştururuz
+    $ git revert 0766c053 25eee4ca a867b4af
+
+    # geri dönüş commitlerinden birine geçiş yapmamızı sağlar
+    $ git checkout 0d1d7fc32
+    
+    #en sonda da ne yaptığınızı en iyi şekilde açıklayan bir mesaj yazınız
+    $ git commit 
+
