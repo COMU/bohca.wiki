@@ -199,17 +199,17 @@ son kaydınızdan beri hiçbir değişiklik yapmamışsanız o zaman kaydınız�
 benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldıralım:
 
 ***
- >     *$ git reset HEAD benchmarks.rb
-      *benchmarks.rb: locally modified
-      *$ git status
-      *# On branch master
-      *# Changes to be committed:
-      *# (use "git reset HEAD <file>..." to unstage)
-      *# modified: README.txt
-      *# Changed but not updated:
-      *# (use "git add <file>..." to update what will be committed)
-      *# (use "git checkout -- <file>..." to discard changes in working directory)
-      *# modified: benchmarks.rb
+ >     $ git reset HEAD benchmarks.rb
+      benchmarks.rb: locally modified
+      $ git status
+      # On branch master
+      # Changes to be committed:
+      # (use "git reset HEAD <file>..." to unstage)
+      # modified: README.txt
+      # Changed but not updated:
+      # (use "git add <file>..." to update what will be committed)
+      # (use "git checkout -- <file>..." to discard changes in working directory)
+      # modified: benchmarks.rb
 ***
 
 "benchmarks.rb" dosyası hazırlık alanından kaldırıldı ama hâlâ değişmiş olarak görünüyor.
@@ -217,12 +217,12 @@ benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldır
 # Değişmiş Durumdaki Bir Dosyayı Değişmemiş Duruma Geri Getirmek
 
 ***
->     *$ git checkout -- benchmarks.rb
-     *$ git status
-     *# On branch master
-     *# Changes to be committed:
-     *# (use "git reset HEAD <file>..." to unstage)
-     *# modified: README.txt
+>     $ git checkout -- benchmarks.rb
+     $ git status
+     # On branch master
+     # Changes to be committed:
+     # (use "git reset HEAD <file>..." to unstage)
+     # modified: README.txt
 ***
 Gördüğünüz gibi değişiklikler çöpe atıldı. Bunun tehlikeli bir komut olduğunu aklınızdan çıkarmayın:
 o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
