@@ -240,7 +240,7 @@ o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
 
 ### Git'de Eski Sürüme Geri Dönme
 ***
->    $git log
+    > $git log
     commit a867b4af366350be2e7c21b8de9cc6504678a61b`
     Author: Me 
     Date:   Thu Nov 4 18:59: 41 2010 -0400
