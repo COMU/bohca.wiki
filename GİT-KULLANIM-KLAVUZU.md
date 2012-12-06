@@ -230,9 +230,10 @@ o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
 # Tüm Kayıttan Bir Dosyayı Kaldırma
 
 ***
->    * $ git filter-branch --tree-filter 'rm -f passwords.txt' HEAD
+    > *$ git filter-branch --tree-filter 'rm -f passwords.txt' HEAD
     *Rewrite 6b9b3cf04e7c5686a9cb838c3f36a8cb6a0fc2bd (21/21)
     *Ref 'refs/heads/master' was rewritten
 
 ***
+
 "passwords.txt" adlı dosyayı tüm geçmişten kaldırmak için filter-branch seçeneği olan "--tree-filter" kullanılabilir.
