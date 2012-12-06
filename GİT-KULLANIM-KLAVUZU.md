@@ -182,3 +182,51 @@ Ancak bu komut ile dosya silinir.Dosyayı geri döndürmek mümkündür.Ve dosya
 `git revert silinen_dosya_log_id`
 
 ***
+
+# Son Kayıt İşlemini Değiştirmek
+
+  Eğer kaydı çok erken yapmışsanız, bazı dosyaları eklemeyi unutmuşsanız ya da kayıt mesajında
+hata yapmışsanız, sık rastlanan düzeltme işlemlerinden birini kullanabilirsiniz. Kaydı değiştirmek
+isterseniz, commit komutunu --amend seçeneğiyle çalıştırabilirsiniz:
+
+`$ git commit --amend`
+
+Bu komut, hazırlık alanındaki değişiklikleri alıp bunları kaydı değiştirmek için kullanır. Eğer
+son kaydınızdan beri hiçbir değişiklik yapmamışsanız o zaman kaydınızın bellek kopyası aynı kalacak ve değiştireceğiniz tek şey kayıt mesajı olacaktır.
+
+# Kayda Hazırlanmış Bir Dosyayı Hazırlık Alanından Kaldırmak
+
+benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldıralım:
+
+`$ git reset HEAD benchmarks.rb
+ benchmarks.rb: locally modified
+ $ git status
+ # On branch master
+ # Changes to be committed:
+ # (use "git reset HEAD <file>..." to unstage)
+ #
+ # modified: README.txt
+ #
+ # Changed but not updated:
+ # (use "git add <file>..." to update what will be committed)
+ # (use "git checkout -- <file>..." to discard changes in working directory)
+ #
+ # modified: benchmarks.rb
+ #`
+
+"benchmarks.rb" dosyası hazırlık alanından kaldırıldı ama hâlâ değişmiş olarak görünüyor.
+
+# Değişmiş Durumdaki Bir Dosyayı Değişmemiş Duruma Geri Getirmek
+
+`$ git checkout -- benchmarks.rb
+ $ git status
+ # On branch master
+ # Changes to be committed:
+ # (use "git reset HEAD <file>..." to unstage)
+ #
+ # modified: README.txt
+ #`
+
+Gördüğünüz gibi değişiklikler çöpe atıldı. Bunun tehlikeli bir komut olduğunu aklınızdan çıkarmayın:
+o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
+
