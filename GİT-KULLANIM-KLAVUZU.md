@@ -237,3 +237,45 @@ o dosyaya yaptığınız bütün değişiklikler şimdi yok oldu.
 ***
 
 "passwords.txt" adlı dosyayı tüm geçmişten kaldırmak için filter-branch seçeneği olan "--tree-filter" kullanılabilir.
+
+# Git'de Eski Sürüme Geri Dönme
+***
+>    $git log
+    commit a867b4af366350be2e7c21b8de9cc6504678a61b`
+    Author: Me 
+    Date:   Thu Nov 4 18:59: 41 2010 -0400
+
+    commit 25eee4caef46ae64aa08e8ab3f988bc917ee1ce4
+    Author: Me 
+    Date:   Thu Nov 4 05:13: 39 2010 -0400
+
+    commit 0766c053c0ea2035e90f504928f8df3c9363b8bd
+    Author: Me 
+    Date:   Thu Nov 4 00:55:06 2010 -0400
+
+    commit 0d1d7fc32e5a947fbd92ee598033d85bfc445a50
+    Author: Me 
+    Date:   Wed Nov 3 23:56:08 2010 -0400
+
+***
+Bu çıktıları gördükten sonra biz "Nov 3" deki eski sürüme dönmek isteyelim. Yapmamız gereken adımlar şunlardır:
+
+>     $ git checkout 0d1d7fc32
+
+ya da eğer geri döndüğümüzde commit yapmak istiyorsak, oraya gidip yeni bir dal oluşturmamız gerekir ki bunun için gereken komut:
+
+    $ git checkout -b old-state 0d1d7fc32
+
+Öte yandan, eğer o zamana kadar yaptığımız her şeyden kurtulmak istiyorsak iki olasılık vardır. Birincisi;
+eğer henüz commit yayınlamadıysak, sıfırlamak basitçe:
+
+    #Bu yerel değişiklikleri yok eder
+    #Saklamak isteyip commit yapmadığımız iş varsa yapmayınız
+    $ git reset --hard 0d1d7fc32
+    #Alternatif olarak işi saklı tutmak için
+    $ git stash
+    $ git reset --hard 0d1d7fc32
+    $ git stash pop
+    #Bu değişiklikleri kaydeder, o halde sıfırlandıktan sonraki parçayı yeniden uygular
+    #Eğer bir şeyler değiştiyse çakışmaları birleştirebilirsin.
+
