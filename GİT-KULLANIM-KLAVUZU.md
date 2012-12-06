@@ -1,4 +1,4 @@
-## Git Nedir?
+> ## Git Nedir?
 
 * Proje geliştirirken, kodlarımızı bir klasörde yedekliyoruz. Ancak yedekler çoğaldıkça hem yedekler karışmaya başlıyor hem de alanımız azalıyor. Bu problemleri çözmeye yarayan yardımcı programlar var. Bunlar bizim çalışmalarımızın yedeğini bizim yerimize alarak hem yerden, zamandan hem de kargaşadan tasarruf etmemizi sağlıyor. Bu araçlara sürüm kontrol sistemleri ya da versiyon kontrol sistemleri deniyor.
 
@@ -199,7 +199,7 @@ son kaydınızdan beri hiçbir değişiklik yapmamışsanız o zaman kaydınız�
 benchmarks.rb dosyasını bu öneriye uygun olarak hazırlık alanından kaldıralım:
 
 ***
- > *$ git reset HEAD benchmarks.rb
+ >     *$ git reset HEAD benchmarks.rb
   *benchmarks.rb: locally modified
   *$ git status
   *# On branch master
