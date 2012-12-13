@@ -6,9 +6,15 @@ Ancak bu şekilde yaptığımızda Git'in son versiyonu kurulmayacaktır. Amacı
 
 
     1.İhtiyaç duyulan paketlerin kurulumunu yapmalıyız.
-       $ sudo aptitude build-dep git-core 
-    2.Git kaynak depoları disk üzerinde çok az yer kaplıyor.
-    3.Git ile dallanma (branching) ve birleştirme(merging) işlemleri kolay ve hızlı
-    4.Git offline olarak kullanılabiliyor.
-    5.Git dağıtık (distributed) olduğu için her bir geliştiricinin makinesinde proje bütün geçmişi ile birlikte tutulabiliyor. İlk başta bunun işlemleri yavaşlattığı ve disk israfı olduğu düşünülebilir. Fakat git'in oldukça etkin algoritmalar kullanması sayesinde bu sorunlar hiç yaşanmıyor.
+             $ sudo aptitude build-dep git-core 
+    2.Git'in son versiyonunu [buradan](http://git-scm.com/) indirmeliyiz.
+             $ wget http://git-core.googlecode.com/files/git-1.7.9.2.tar.gz
+    3.İndirdiğimiz paketi açıp içerisine geçmeliyiz.
+             $ tar zxvf git-1.7.9.2.tar.gz && cd git-1.7.9.2 
+    4.Ve daha sonra kaynak kodları make ile derleyip kurulumu gerçekleştirmeliyiz.
+             $ ./configure
+             $ make
+             $ sudo make install
+    5.Kurulumu kontrol edelim.
+             $ git --version 
 
