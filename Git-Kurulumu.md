@@ -6,7 +6,7 @@ Ancak bu şekilde yaptığımızda Git'in son versiyonu kurulmayacaktır. Amacı
 
 
     1.İhtiyaç duyulan paketlerin kurulumunu yapmalıyız.
-   > $ sudo aptitude build-dep git-core 
+       $ sudo aptitude build-dep git-core 
     2.Git kaynak depoları disk üzerinde çok az yer kaplıyor.
     3.Git ile dallanma (branching) ve birleştirme(merging) işlemleri kolay ve hızlı
     4.Git offline olarak kullanılabiliyor.
