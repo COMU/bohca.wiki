@@ -17,3 +17,5 @@ Ancak bu şekilde yaptığımızda Git'in son versiyonu kurulmayacaktır. Amacı
              $ sudo make install
     5.Kurulumu kontrol edelim.
              $ git --version 
+
+   Paketi kurduktan sonra git yapılandırmasına geçiyoruz.(Bu kısmı isterseniz yapmazsınız.Ama buradaki isim ve mail bilgilerini vermediğiniz zaman proje üzerinde commit yaptığınızda, commit mesajlarınızda github kullanıcı adınız değil de commiti yaptığınız bilgisayarın kullanıcı adı görünür.)
