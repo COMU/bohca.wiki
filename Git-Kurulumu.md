@@ -22,7 +22,7 @@ Ancak bu şekilde yaptığımızda Git'in son versiyonu kurulmayacaktır. Amacı
  
   Paketi kurduktan sonra git yapılandırmasına geçiyoruz.(Bu kısmı isterseniz yapmazsınız.Ama buradaki isim ve mail bilgilerini vermediğiniz zaman proje üzerinde commit yaptığınızda, commit mesajlarınızda github kullanıcı adınız değil de commiti yaptığınız bilgisayarın kullanıcı adı görünür.)
 
-  `git config --global user.name "kullanıcı adınız"
-   git config --global user.email "eposta adresiniz"`
+  `> git config --global user.name "kullanıcı adınız"
+   > git config --global user.email "eposta adresiniz"`
   
 
