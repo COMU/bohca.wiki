@@ -7,7 +7,7 @@ Ancak bu şekilde yaptığımızda Git'in son versiyonu kurulmayacaktır. Amacı
 
     1.İhtiyaç duyulan paketlerin kurulumunu yapmalıyız.
              $ sudo aptitude build-dep git-core 
-    2.Git'in son versiyonunu [buradan](http://git-scm.com/) indirmeliyiz.
+    2.Git'in son versiyonunu  [buradan](http://git-scm.com/)indirmeliyiz.
              $ wget http://git-core.googlecode.com/files/git-1.7.9.2.tar.gz
     3.İndirdiğimiz paketi açıp içerisine geçmeliyiz.
              $ tar zxvf git-1.7.9.2.tar.gz && cd git-1.7.9.2 
