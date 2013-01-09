@@ -1,4 +1,4 @@
-Git paketini ubuntu'da konsola şu komutu vererek yapabiliriz.
+Git paketini ubuntu'da konsola şu komutu vererek kurabiliriz.
  
  `sudo apt-get install git-core`
  
