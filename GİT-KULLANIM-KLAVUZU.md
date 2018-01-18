@@ -111,7 +111,7 @@ Buna benzer bir ekran çıktısı aldıysak işlemi doğru tamamlamışız demek
 * Github'ta Account settings'te sol taraftaki add ssh key bölümüne girip oraya ssh keyimizi ekliyoruz.
 
 Sıra geldi github'taki projemizi bilgisayarımıza çekmeye.
-Git üç ağaç kolu şeklinde çalışıyor diyebiliriz.İlk kısım çalıştığımız dizin,ikinci kısım yereldeki depomuz,diğer kısım ise uzak depodur.Şimdi **clone** komutu ile uzaktaki projeyi çekeceğiz.
+Git üç ağaç kolu şeklinde çalışıyor diyebiliriz.İlk kısım çalıştığımız dizin,ikinci kısım yereldeki depomuz,diğer kısım ise uzak depodur. Şimdi **clone** komutu ile uzaktaki projeyi çekeceğiz.
 
 
 ***
